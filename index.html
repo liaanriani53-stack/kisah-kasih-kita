@@ -1,0 +1,514 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kisah Kasih Kita - Princess Lyy</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Georgia', serif;
+    }body{
+  background: linear-gradient(135deg,#ffd6e7,#ffc0cb,#ffe4ef);
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+.book{
+  width:90%;
+  max-width:900px;
+  height:580px;
+  position:relative;
+  perspective:2000px;
+}
+
+.page{
+  width:100%;
+  height:100%;
+  background:white;
+  position:absolute;
+  border-radius:25px;
+  box-shadow:
+  0 20px 40px rgba(0,0,0,0.2),
+  inset 0 0 20px rgba(255,192,203,0.5);
+  padding:40px;
+  transform-origin:left;
+  transition:1s;
+  backface-visibility:hidden;
+  overflow:auto;
+  border:8px solid #ffb6c1;
+}
+
+.page h1{
+  color:#ff4f88;
+  text-align:center;
+  margin-top:40px;
+  font-size:45px;
+  text-shadow:2px 2px 10px pink;
+}
+
+.page h2{
+  color:#ff5f9e;
+  margin-bottom:15px;
+}
+
+.page p{
+  color:#7a3b55;
+  line-height:1.9;
+  font-size:18px;
+  margin-top:15px;
+  text-align:justify;
+}
+
+.cover{
+  background:linear-gradient(145deg,#ff8fc4,#ffc0dd,#ffe0f0);
+  color:white;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+.cover::before{
+  content:'🌸 💖 ✨ 🌷 💕';
+  position:absolute;
+  top:25px;
+  font-size:35px;
+  animation:glow 3s infinite alternate;
+}
+
+@keyframes glow{
+  from{opacity:0.5;}
+  to{opacity:1; transform:scale(1.1);}
+}
+
+.cover h1{
+  font-size:60px;
+  margin-bottom:20px;
+  color:white;
+  text-shadow:0 0 15px #ff4f88;
+}
+
+.cover h3{
+  font-size:28px;
+  margin-top:15px;
+  color:#fff6fb;
+}
+
+.quote{
+  margin-top:30px;
+  font-size:20px;
+  width:80%;
+  line-height:1.8;
+  color:#fff;
+}
+
+.nav{
+  position:absolute;
+  bottom:15px;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  z-index:999;
+}
+
+button{
+  padding:12px 22px;
+  border:none;
+  border-radius:50px;
+  background:linear-gradient(145deg,#ff5fa2,#ff9fcf);
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  box-shadow:0 8px 20px rgba(255,105,180,0.5);
+  transition:0.3s;
+}
+
+button:hover{
+  transform:translateY(-3px) scale(1.05);
+}
+
+.bookmark{
+  position:absolute;
+  top:-5px;
+  right:50px;
+  width:45px;
+  height:130px;
+  background:linear-gradient(#ff4f88,#ffb6d0);
+  border-radius:0 0 15px 15px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+  z-index:999;
+}
+
+.bookmark::after{
+  content:'💖';
+  position:absolute;
+  bottom:10px;
+  left:8px;
+  font-size:25px;
+}
+
+.page-number{
+  position:absolute;
+  bottom:15px;
+  right:25px;
+  color:#ff5f9e;
+  font-weight:bold;
+  font-size:17px;
+}
+
+.flower{
+  position:absolute;
+  font-size:25px;
+  animation:float 6s infinite linear;
+  opacity:0.6;
+}
+
+@keyframes float{
+  from{
+    transform:translateY(100vh) rotate(0deg);
+  }
+  to{
+    transform:translateY(-120vh) rotate(360deg);
+  }
+}
+
+.chapter-title{
+  text-align:center;
+  font-size:35px;
+  color:#ff4f88;
+  margin-bottom:25px;
+  text-shadow:1px 1px 8px pink;
+}
+
+.mini-box{
+  margin-top:25px;
+  background:#fff0f7;
+  padding:20px;
+  border-radius:20px;
+  border:3px dashed #ff9fcf;
+  box-shadow:0 5px 15px rgba(255,182,193,0.4);
+}
+
+@media(max-width:700px){
+  .page{
+    padding:25px;
+  }
+
+  .cover h1{
+    font-size:40px;
+  }
+
+  .page h1{
+    font-size:33px;
+  }
+
+  .page p{
+    font-size:16px;
+  }
+}
+
+  </style>
+</head>
+<body><div class="flower" style="left:10%;animation-delay:0s;">🌸</div>
+<div class="flower" style="left:30%;animation-delay:2s;">✨</div>
+<div class="flower" style="left:50%;animation-delay:4s;">💖</div>
+<div class="flower" style="left:70%;animation-delay:1s;">🌷</div>
+<div class="flower" style="left:90%;animation-delay:3s;">💕</div><div class="book"><div class="bookmark"></div><div class="page cover" id="page0">
+  <h1>Kisah Kasih Kita</h1>
+  <h3>Karangan Princess Lyy 👸</h3>  <div class="quote">
+    “Beberapa kisah hadir untuk dikenang,
+    bukan untuk dimiliki.
+    Tapi semua kenangan akan tetap hidup
+    di dalam hati.” 💕
+  </div>  <p style="margin-top:35px;font-size:22px;color:white;">
+    By Liya ✨
+  </p>  <div class="page-number">Cover</div>
+</div><div class="page" id="page1" style="display:none;">
+  <div class="chapter-title">Bab 1</div>
+  <h2>Halaman 1</h2>  <p>
+    Sore itu langit terlihat begitu indah dengan warna merah muda yang perlahan menyelimuti kota kecil tempat Lia tinggal. Angin berhembus pelan membawa aroma hujan yang baru saja turun beberapa menit lalu. Lia duduk sendiri di dekat jendela kamar sambil memegang buku kecil berwarna pink yang selalu ia simpan di meja belajarnya. Di dalam buku itu tersimpan banyak cerita tentang seseorang yang diam-diam berhasil membuat harinya terasa lebih berwarna.
+    <br><br>
+    Lia tersenyum kecil ketika mengingat pertama kali mereka bertemu. Semuanya terasa biasa saja pada awalnya, sampai akhirnya senyum sederhana itu berubah menjadi alasan Lia selalu menunggu hari esok datang lebih cepat. Entah kenapa, setiap kali melihatnya, jantung Lia selalu berdetak lebih cepat dari biasanya. Bahkan suara langkah kaki orang itu saja sudah cukup membuat Lia gugup sepanjang hari.
+    <br><br>
+    Malam mulai datang perlahan. Lampu-lampu kota mulai menyala satu per satu, membuat suasana terlihat hangat dan tenang. Lia memejamkan mata sambil tersenyum tipis. Dalam hati ia berharap, semoga kisah yang sedang dimulai ini akan menjadi kenangan indah yang tidak mudah dilupakan.
+  </p>  <div class="page-number">1</div>
+</div><div class="page" id="page2" style="display:none;">
+  <div class="chapter-title">Bab 2</div>
+  <h2>Halaman 16</h2>  <p>
+    Hari demi hari berlalu begitu cepat sampai Lia sendiri tidak sadar kalau perasaannya mulai tumbuh semakin dalam. Awalnya ia berpikir semua ini hanya rasa kagum biasa, namun setiap kali melihat senyum itu, ada rasa hangat yang selalu muncul di dalam hatinya. Bahkan hal kecil seperti mendengar namanya dipanggil saja sudah cukup membuat Lia tersenyum diam-diam sepanjang hari.
+    <br><br>
+    Pagi itu sekolah terasa lebih cerah dari biasanya. Cahaya matahari masuk melalui jendela kelas dan membuat suasana menjadi hangat. Lia duduk di bangkunya sambil memandangi halaman buku, meski sebenarnya pikirannya sedang melayang entah ke mana. Sesekali ia melirik ke arah pintu kelas, berharap seseorang yang ia tunggu segera datang.
+    <br><br>
+    Dan benar saja, beberapa menit kemudian orang itu muncul sambil membawa tas hitam favoritnya. Seperti biasa, langkahnya santai namun entah kenapa selalu berhasil membuat Lia salah tingkah. Lia buru-buru menunduk pura-pura membaca agar tidak ketahuan sedang memperhatikannya.
+    <br><br>
+    “Lia, kamu kenapa sih dari tadi senyum sendiri?” tanya sahabatnya sambil tertawa kecil.
+    <br><br>
+    Lia langsung menggeleng cepat. Wajahnya memerah karena malu. Ia sendiri bingung kenapa sekarang semuanya terasa berbeda. Dunia yang dulu biasa saja perlahan berubah menjadi lebih indah sejak orang itu hadir di hidupnya.
+    <br><br>
+    Jam pelajaran berlalu seperti biasa, namun ada satu hal yang membuat hari itu terasa spesial. Untuk pertama kalinya, mereka duduk berdekatan saat guru meminta semua murid membuat kelompok. Jantung Lia berdetak sangat cepat sampai ia takut semua orang bisa mendengarnya.
+    <br><br>
+    “Kayaknya kita satu kelompok,” katanya sambil tersenyum kecil.
+    <br><br>
+    Lia hanya mengangguk pelan karena terlalu gugup untuk menjawab lebih banyak. Tapi di dalam hati, ia merasa sangat bahagia.
+    <br><br>
+    Sejak saat itu mereka mulai sering berbicara. Obrolannya memang sederhana, hanya tentang tugas sekolah, lagu favorit, atau hal random yang membuat mereka tertawa bersama. Namun bagi Lia, semua itu terasa sangat berarti.
+    <br><br>
+    Malam harinya, Lia kembali membuka buku kecil pink miliknya. Dengan senyum tipis, ia menuliskan satu kalimat di halaman terakhir.
+    <br><br>
+    “Kadang kebahagiaan datang dari seseorang yang awalnya tidak pernah kita duga.” 💕
+  </p>  <div class="page-number">16</div>
+</div><div class="page" id="page3" style="display:none;">
+  <div class="chapter-title">Bab 2</div>
+  <h2>Halaman 17</h2>  <p>
+    Hujan turun cukup deras sore itu. Langit yang sejak tadi mendung akhirnya benar-benar menumpahkan airnya ke bumi. Banyak siswa memilih bertahan di sekolah sambil menunggu hujan reda, termasuk Lia yang berdiri sendirian di dekat jendela lorong kelas.
+    <br><br>
+    Lia memperhatikan rintik hujan yang jatuh perlahan sambil memeluk bukunya erat. Entah kenapa suasana hujan selalu membuatnya banyak berpikir. Tentang perasaan, tentang harapan, dan tentang seseorang yang sekarang perlahan memenuhi isi hatinya.
+    <br><br>
+    Tiba-tiba langkah kaki terdengar mendekat.
+    <br><br>
+    “Kamu belum pulang?”
+    <br><br>
+    Lia menoleh dan mendapati orang itu berdiri tepat di sampingnya sambil memegang payung hitam. Jantung Lia langsung berdegup cepat seperti biasanya.
+    <br><br>
+    “Belum… masih nunggu hujan reda,” jawab Lia pelan.
+    <br><br>
+    Ia mengangguk kecil lalu ikut berdiri di samping Lia sambil memandangi hujan yang turun semakin deras. Untuk beberapa saat, mereka hanya diam. Namun anehnya, diam bersama orang itu justru terasa nyaman.
+    <br><br>
+    “Kamu suka hujan?” tanyanya lagi.
+    <br><br>
+    Lia tersenyum kecil sebelum menjawab.
+    <br><br>
+    “Suka… karena suasananya tenang.”
+    <br><br>
+    Orang itu tertawa pelan lalu mengangguk setuju. Obrolan kecil itu terus berlanjut cukup lama sampai tanpa sadar sekolah mulai sepi. Hanya tersisa suara hujan dan tawa kecil mereka yang sesekali terdengar.
+    <br><br>
+    Saat hujan mulai mengecil, ia membuka payungnya perlahan.
+    <br><br>
+    “Aku anter pulang ya.”
+    <br><br>
+    Lia terdiam beberapa detik sebelum akhirnya mengangguk malu. Sepanjang perjalanan pulang, mereka berjalan berdampingan di bawah satu payung yang sama.
+    <br><br>
+    Dan sejak hari itu, Lia sadar… beberapa kenangan sederhana ternyata bisa terasa sangat istimewa jika dilakukan bersama orang yang tepat. ✨
+  </p>  <div class="page-number">17</div>
+</div><div class="page" id="page3" style="display:none;">
+  <div class="chapter-title">Bab 1</div>
+  <h2>Halaman 3</h2>  <p>
+    Waktu terus berjalan dan tanpa sadar Lia mulai terbiasa dengan kehadiran seseorang itu di setiap harinya. Kadang mereka bertukar senyum kecil, kadang hanya saling diam sambil mencuri pandang dari kejauhan. Meski sederhana, semua itu cukup membuat hati Lia merasa bahagia.
+    <br><br>
+    Sepulang sekolah, hujan turun cukup deras. Banyak siswa memilih menunggu di depan kelas sambil berharap hujan cepat reda. Lia berdiri di dekat jendela sambil memperhatikan rintik hujan yang jatuh perlahan ke tanah. Tiba-tiba seseorang datang menghampirinya sambil membawa payung berwarna hitam.
+    <br><br>
+    “Kamu belum pulang?” tanyanya pelan.
+    <br><br>
+    Lia sedikit terkejut namun mencoba terlihat tenang. Ia menggeleng pelan sambil tersenyum kecil. Untuk pertama kalinya mereka berbicara lebih lama dibanding biasanya. Obrolan sederhana itu terasa begitu hangat sampai Lia lupa kalau hujan di luar masih belum berhenti.
+    <br><br>
+    Sejak hari itu, Lia mulai percaya bahwa mungkin takdir memang sedang mempertemukan mereka sedikit demi sedikit.
+  </p>  <div class="page-number">3</div>
+</div><div class="page" id="page2" style="display:none;">
+  <div class="chapter-title">Bab 2</div>
+  <h2>Halaman 16 - 32</h2>  <p>
+    Hari demi hari berlalu, namun rasa itu semakin tumbuh.
+    Mereka mulai berbagi cerita kecil,
+    tertawa bersama,
+    dan saling menyimpan rahasia.
+    Lia mulai percaya bahwa mungkin,
+    kisah ini akan bertahan lama.
+  </p>  <div class="mini-box">
+    🌸 Bab 2 = Halaman 16 sampai 32
+  </div>  <div class="page-number">2</div>
+</div><div class="page" id="page3" style="display:none;">
+  <div class="chapter-title">Bab 3</div>
+  <h2>Halaman 33 - 48</h2>  <p>
+    Namun tak semua kisah berjalan indah.
+    Ada rasa kecewa,
+    ada air mata,
+    dan ada hati yang perlahan belajar ikhlas.
+    Tetapi kenangan mereka tetap menjadi bagian
+    terindah yang pernah ada.
+  </p>  <div class="mini-box">
+    💕 Bab 3 = Halaman 33 sampai 48
+  </div>  <div class="page-number">3</div>
+</div><div class="page" id="page4" style="display:none;">
+  <div class="chapter-title">Bab 3</div>
+  <h2>Halaman 33</h2>  <p>
+    Waktu terus berjalan dan hubungan mereka semakin dekat dari sebelumnya. Hampir setiap hari Lia dan dirinya menghabiskan waktu bersama, mulai dari belajar di perpustakaan sampai sekadar berjalan santai sepulang sekolah. Banyak orang mulai menyadari kedekatan mereka dan sering menggoda Lia setiap kali orang itu datang menghampiri.
+    <br><br>
+    Meski malu, diam-diam Lia menikmati semua itu. Ia merasa hidupnya perlahan berubah menjadi lebih berwarna. Bahkan hari yang melelahkan pun terasa ringan hanya karena mendengar suara seseorang yang kini selalu ada di pikirannya.
+    <br><br>
+    Namun di balik kebahagiaan itu, Lia mulai takut. Takut jika semua ini hanya sementara. Takut jika suatu saat semuanya berubah dan meninggalkan luka yang sulit disembuhkan.
+    <br><br>
+    Malam itu Lia duduk di balkon rumah sambil menatap langit penuh bintang. Angin malam terasa dingin menyentuh wajahnya. Ia memeluk lututnya perlahan sambil mengingat semua momen indah yang pernah mereka lalui bersama.
+    <br><br>
+    “Kalau suatu hari semuanya berubah… aku harus gimana?” bisik Lia pelan.
+    <br><br>
+    Tapi di sisi lain, Lia juga sadar bahwa hidup memang selalu penuh kejutan. Tidak semua hal bisa berjalan sesuai harapan. Kadang kebahagiaan datang hanya untuk mengajarkan arti kehilangan.
+    <br><br>
+    Meski begitu, Lia tetap memilih menikmati setiap detik yang ada. Karena baginya, kenangan indah tetaplah kenangan indah meski akhirnya harus berakhir.
+  </p>  <div class="page-number">33</div>
+</div><div class="page" id="page5" style="display:none;">
+  <div class="chapter-title">Bab 4</div>
+  <h2>Halaman 49</h2>  <p>
+    Beberapa minggu kemudian, semuanya mulai terasa berbeda. Orang yang dulu selalu ada kini perlahan berubah menjadi lebih sibuk dan sulit ditemui. Pesan-pesan Lia mulai jarang dibalas cepat seperti biasanya. Obrolan mereka pun tidak lagi selama dulu.
+    <br><br>
+    Lia mencoba berpikir positif. Ia percaya mungkin orang itu hanya sedang banyak urusan. Namun semakin hari, jarak di antara mereka terasa semakin nyata.
+    <br><br>
+    Sampai akhirnya suatu sore Lia melihat sesuatu yang membuat hatinya terasa hancur. Dari kejauhan, ia melihat orang itu tertawa bersama seseorang yang belum pernah Lia lihat sebelumnya. Tatapan hangat yang dulu sering diberikan kepada Lia kini terlihat untuk orang lain.
+    <br><br>
+    Dada Lia terasa sesak. Ia berusaha tersenyum meski sebenarnya air matanya hampir jatuh.
+    <br><br>
+    Hari itu Lia pulang lebih cepat dari biasanya. Sesampainya di kamar, ia langsung menjatuhkan tubuhnya ke tempat tidur sambil memeluk bantal erat.
+    <br><br>
+    Kadang yang paling menyakitkan bukan tentang kehilangan seseorang, tapi tentang melihat seseorang perlahan berubah menjadi asing.
+    <br><br>
+    Malam itu untuk pertama kalinya Lia menangis karena cinta.
+  </p>  <div class="page-number">49</div>
+</div><div class="page" id="page6" style="display:none;">
+  <div class="chapter-title">Bab 5</div>
+  <h2>Halaman 65</h2>  <p>
+    Hari-hari setelah itu terasa sangat berat bagi Lia. Ia masih datang ke sekolah seperti biasa, masih tersenyum kepada teman-temannya, dan masih mencoba terlihat baik-baik saja. Padahal di dalam hatinya ada banyak rasa kecewa yang belum sempat ia ceritakan kepada siapa pun.
+    <br><br>
+    Lia mulai belajar menerima kenyataan bahwa tidak semua orang yang datang akan tinggal selamanya. Ada yang hadir hanya untuk memberikan kebahagiaan sementara lalu pergi meninggalkan pelajaran hidup.
+    <br><br>
+    Meski begitu, Lia tidak ingin terus terpuruk. Ia mencoba perlahan bangkit dan kembali mencintai dirinya sendiri.
+    <br><br>
+    Setiap malam Lia mulai menulis banyak hal di buku kecil pink miliknya. Tentang rasa sakit, tentang harapan, dan tentang semua hal yang belum sempat ia ungkapkan.
+    <br><br>
+    Sampai suatu hari Lia sadar… dirinya jauh lebih kuat dari yang ia kira.
+    <br><br>
+    Luka memang tidak langsung sembuh dalam semalam. Tapi waktu perlahan mengajarkan Lia bahwa dirinya pantas mendapatkan kebahagiaan yang lebih baik.
+  </p>  <div class="page-number">65</div>
+</div><div class="page" id="page7" style="display:none;">
+  <div class="chapter-title">Bab 6</div>
+  <h2>Halaman 81</h2>  <p>
+    Beberapa bulan berlalu sejak semua kejadian itu. Kini Lia mulai terlihat lebih ceria dibanding sebelumnya. Ia kembali menikmati hari-harinya tanpa harus terus memikirkan seseorang yang dulu pernah menjadi pusat dunianya.
+    <br><br>
+    Lia mulai fokus mengejar impiannya. Ia belajar lebih giat, mencoba banyak hal baru, dan perlahan menemukan kembali versi terbaik dari dirinya sendiri.
+    <br><br>
+    Kadang kenangan lama memang masih datang tiba-tiba. Namun sekarang Lia tidak lagi menangis karenanya. Ia justru tersenyum karena sadar bahwa semua yang pernah terjadi telah membuatnya menjadi lebih dewasa.
+    <br><br>
+    Sore itu Lia kembali duduk di dekat jendela kamar seperti pertama kali semuanya dimulai. Langit terlihat indah dengan warna senja yang menenangkan.
+    <br><br>
+    Lia tersenyum kecil sambil menutup buku pink miliknya perlahan.
+    <br><br>
+    “Terima kasih untuk semua kenangannya.”
+    <br><br>
+    Dan sejak saat itu, Lia tahu bahwa dirinya tidak lagi hidup di masa lalu.
+  </p>  <div class="page-number">81</div>
+</div><div class="page" id="page8" style="display:none;">
+  <div class="chapter-title">Bab 7</div>
+  <h2>Halaman 97</h2>  <p>
+    Kehidupan Lia perlahan berubah menjadi lebih tenang. Kini ia tidak lagi menunggu pesan dari seseorang setiap malam atau berharap ada kabar yang datang secara tiba-tiba. Semua rasa yang dulu terasa begitu besar perlahan berubah menjadi kenangan biasa.
+    <br><br>
+    Suatu hari Lia pergi ke sebuah toko buku kecil yang berada tidak jauh dari rumahnya. Tempat itu selalu menjadi tempat favorit Lia saat ingin menenangkan pikiran. Aroma buku baru dan suasana hangat di dalam toko membuat hatinya merasa nyaman.
+    <br><br>
+    Saat sedang memilih novel di salah satu rak, tiba-tiba seseorang tanpa sengaja menjatuhkan buku tepat di dekat Lia.
+    <br><br>
+    “Eh maaf,” ucap orang itu sambil tersenyum malu.
+    <br><br>
+    Lia membantu mengambil buku tersebut lalu tersenyum kecil. Untuk pertama kalinya setelah sekian lama, Lia berbicara dengan seseorang tanpa membandingkannya dengan masa lalu.
+    <br><br>
+    Mereka sempat berbincang cukup lama tentang buku favorit, musik, dan mimpi-mimpi kecil yang ingin dicapai. Anehnya, obrolan itu terasa ringan dan nyaman.
+    <br><br>
+    Malam harinya Lia tersenyum sendiri sambil mengingat kejadian tadi. Bukan karena langsung jatuh cinta, tapi karena akhirnya Lia sadar bahwa hidupnya masih punya banyak cerita baru yang belum ia temukan.
+    <br><br>
+    Kadang kita terlalu sibuk mempertahankan masa lalu sampai lupa bahwa masa depan juga bisa membawa kebahagiaan.
+    <br><br>
+    Lia menatap langit malam dari jendela kamarnya sambil tersenyum tipis.
+    <br><br>
+    “Mungkin… ini awal yang baru.” ✨
+  </p>  <div class="page-number">97</div>
+</div><div class="page" id="page9" style="display:none;">
+  <div class="chapter-title">Bab 8</div>
+  <h2>Halaman 113</h2>  <p>
+    Hari-hari terus berjalan dan Lia mulai benar-benar menikmati hidupnya kembali. Kini ia lebih sering tertawa, lebih percaya diri, dan tidak lagi merasa kosong seperti dulu.
+    <br><br>
+    Semua luka yang pernah ada memang belum sepenuhnya hilang, namun Lia sudah belajar berdamai dengan semuanya. Ia sadar bahwa setiap rasa sakit ternyata membawa pelajaran yang membuat dirinya tumbuh menjadi lebih kuat.
+    <br><br>
+    Suatu sore Lia kembali membuka buku pink miliknya yang sudah penuh dengan tulisan dan kenangan. Ia membaca satu per satu halaman yang pernah ia tulis sambil tersenyum kecil.
+    <br><br>
+    Ada banyak cerita bahagia di dalamnya. Ada juga air mata dan kecewa yang pernah membuatnya merasa hancur. Namun sekarang semua itu tidak lagi terasa menyakitkan.
+    <br><br>
+    Lia menutup buku itu perlahan lalu memeluknya erat.
+    <br><br>
+    “Terima kasih ya… karena pernah hadir di hidup aku.”
+    <br><br>
+    Angin sore berhembus lembut melewati jendela kamar. Langit terlihat sangat indah dengan warna jingga yang perlahan berubah gelap.
+    <br><br>
+    Lia tersenyum sambil memandangi langit di luar sana. Untuk pertama kalinya setelah sekian lama, ia merasa benar-benar bahagia tanpa harus bergantung pada siapa pun.
+    <br><br>
+    Dan di saat itu Lia sadar… cinta paling penting bukan tentang dicintai seseorang, tapi tentang bagaimana kita belajar mencintai diri sendiri.
+    <br><br>
+    Karena pada akhirnya, hati yang pernah terluka tetap bisa kembali bahagia.
+    <br><br>
+    💖 Tamat 💖
+  </p>  <div class="page-number">113</div>
+</div><div class="page" id="page10" style="display:none;">
+  <div class="chapter-title">Halaman Terakhir ✨</div>  <p>
+    Tidak semua kisah cinta harus berakhir bersama.
+    Kadang ada cerita yang hadir hanya untuk memberi pelajaran,
+    membuat kita lebih kuat,
+    dan mengajarkan arti tulus mencintai seseorang.
+    <br><br>
+    Jangan takut kehilangan,
+    karena setiap orang yang pergi akan diganti dengan hal baik lainnya di waktu yang tepat.
+    <br><br>
+    Tetaplah menjadi dirimu sendiri,
+    tetaplah bersinar,
+    dan jangan pernah merasa tidak berharga hanya karena seseorang gagal menghargaimu.
+    <br><br>
+    Karena pada akhirnya,
+    orang yang tepat akan datang tanpa membuatmu harus memaksa.
+    <br><br>
+    💖 “Setelah hujan pasti ada pelangi,
+    setelah luka pasti ada bahagia.” 💖
+    <br><br>
+    — Princess Lyy 👸
+  </p>  <div class="page-number">128</div>
+</div><div class="page" id="page5" style="display:none;">
+  <div class="chapter-title">Preview 128 Halaman 📚</div>  <p>
+    Halaman 1 • Halaman 2 • Halaman 3 • Halaman 4 • Halaman 5 • Halaman 6 • Halaman 7 • Halaman 8 • Halaman 9 • Halaman 10<br><br>Halaman 11 • Halaman 12 • Halaman 13 • Halaman 14 • Halaman 15 • Halaman 16 • Halaman 17 • Halaman 18 • Halaman 19 • Halaman 20<br><br>
+
+Halaman 21 • Halaman 22 • Halaman 23 • Halaman 24 • Halaman 25 • Halaman 26 • Halaman 27 • Halaman 28 • Halaman 29 • Halaman 30<br><br>
+
+... dan seterusnya sampai halaman 128 ✨
+
+  </p>  <div class="mini-box">
+    🌸 Jadi sekarang novel terlihat seperti benar-benar punya banyak halaman.
+  </div>  <div class="page-number">128 Halaman</div>
+</div><div class="nav">
+  <button onclick="prevPage()">⬅ Halaman Sebelumnya</button>
+  <button onclick="nextPage()">Halaman Berikutnya ➡</button>
+</div></div><script>
+  let currentPage = 0;
+  const pages = document.querySelectorAll('.page');
+
+  function showPage(index){
+    pages.forEach((page)=>{
+      page.style.display='none';
+    });
+
+    pages[index].style.display='block';
+  }
+
+  function nextPage(){
+    if(currentPage < pages.length-1){
+      currentPage++;
+      showPage(currentPage);
+    }
+  }
+
+  function prevPage(){
+    if(currentPage > 0){
+      currentPage--;
+      showPage(currentPage);
+    }
+  }
+</script></body>
+</html>
